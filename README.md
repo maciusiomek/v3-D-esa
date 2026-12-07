@@ -64,7 +64,7 @@ You'll need five types of screws for this project.
 You'll also need 8 M6 nuts, one washer and 6 M6 caps (I improvised with washers because I couldn't find these caps).
 <br>
 <br>
-You also need to print out your parts. DO NOT print out 'the orange parts' and everything between the clamp and the monitor mount (the things on the picture bellow!). The plastic is too flexible and acts like a spring, which makes the monitor really annoying to use. Without these parts, the arm feels really sturdy and just works as intended.<br>
+You also need to print out your parts. DO NOT print out 'the orange parts' and everything between the clamp and the monitor mount (the things on the picture bellow!). The plastic is too flexible and acts like a spring, which makes the monitor really annoying to use. Without these parts, the arm feels really sturdy and just works as intended. I'm planning to repurpose it as a camera/phone/anything mount arm thing above the monitor, I don't have the time to redesign it rn though.<br>
 
 <img width="350" height="" alt="IMG_20261110_201446" src="https://github.com/user-attachments/assets/df9f6616-1514-497a-bf9b-6c562b12bdb2" />
 <img width="350" height="" alt="IMG_20261110_171306" src="https://github.com/user-attachments/assets/58a7f507-778e-4c9d-8b92-b5e0d4ae6cc1" />
@@ -72,13 +72,16 @@ You also need to print out your parts. DO NOT print out 'the orange parts' and e
 
 
 
+First, add glue or silicone to the channels of the clap. It's added to add some friction on the mounting surface and to avoid scratches. <br>
+<img width="300" height="" alt="IMG_20261110_150014" src="https://github.com/user-attachments/assets/577a18f3-9e1b-4bb9-90b9-d84d082968c1" />
 
+<br>
 Assemble the clamp by putting one part of the hinge into the plate with 28 screws (ID 2) and then screw in the top-bottom plate to it.
 
 <img width="1000" height="auto" alt="Ramie_monitora_2026-Oct-18_07-58-44PM-000_CustomizedView38029924027" src="https://github.com/user-attachments/assets/6af57616-0b93-4410-a65c-5ee506ede9c8" />
 
 Screw in the 3 screws (ID 3) on top and bottom
-<img width="1000" height="auto" alt="Ramie_monitora_2026-Oct-17_08-11-03PM-000_CustomizedView26192489886" src="https://github.com/user-attachments/assets/14cd5d06-366a-4228-9323-ca7d901cfb44" />
+<img width="1000" height="auto" aorpheus hlt="Ramie_monitora_2026-Oct-17_08-11-03PM-000_CustomizedView26192489886" src="https://github.com/user-attachments/assets/14cd5d06-366a-4228-9323-ca7d901cfb44" />
 
 
 
@@ -103,6 +106,9 @@ Now it would be a good idea to mount your monitor to the monitor mount. Use four
 Now use the M6 screw (ID 1) as a pin on the hinge. I would recommend to use one washer on the bottom and two nuts to create a jam nut. Don't screw the in too much to avoid too much friction. So yay, you're done!
 
 <hr>
-No AI was used in the making of this project.<br>
-<img width="150" height="auto" alt="image" src="https://github.com/user-attachments/assets/31fa0a0f-d9f5-445f-b6bf-405257bba26e" />
+This project was created for the second week of <a href="https://halflife.hackclub.com/">Half Life</a>, a YSWS (You Ship, We Ship) hardware program funded by a nonprofit foundation, <a href="https://hackclub.com/">Hack Club</a>! If you're a teen (13-19yo), then definitely go check them out!<br>
+<img width="" height="150" alt="flag-orpheus-left" src="https://github.com/user-attachments/assets/55958242-a9f1-407f-b6aa-610af2f07aec" />
+
+<img width="" height="150" alt="logo" src="https://github.com/user-attachments/assets/5176cc74-8438-48fe-b9b0-7eb7acc5e2d7" />
+
 
