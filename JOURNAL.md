@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv4rdj4p0f7v01n0bjw6evgn)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> An arm for my monitor and some speaker mounts
+> A monitor arm that is fully 3D printed! It's designed to be mounted on a windowsill and you can also add a phone holder (that I'm definitely going to use for recording lapse!)
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@
 
 **0.25h**
 
-Did some simple measurements today, because I'm just tired after school. So basically I just checked out what distance between me and the monitor seems good, dimensions of the clamp, vesa mount, etc. So yeah, that's all for today. Gonna boot up fusion tomorrow to start modeling
+Did some simple measurements today, because I'm just tired after school. So basically I just checked out what distance between me and the monitor seems good, dimensions of the clamp, vesa mount, etc. So yeah, that's all for today. Gonna boot up fusion tomorrow to start modeling 
 
 ![1000329142](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/1ca084d97515fd90e8bdede0acee3a5cdf2181124faa743b046ec2d1621e8dab.jpg)
 
@@ -55,7 +55,7 @@ Nothing much today, I added four screw holes for the vesa mount and tried to sta
 
 **1.7h**
 
-So today I added some holder thingies for the speakers. I'm not proud of them, so I'm likely going to redesign them tomorrow unless I'll start designing that clamp.
+So today I added some holder thingies for the speakers. I'm not proud of them, so I'm likely going to redesign them tomorrow unless I'll start designing that clamp. 
 
 (yes, I do know that I could make it slimmer, I just think 50x50mm looks cool)
 ![72b888ac-2e13-4521-bbac-cab582b3adff](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/aee8986bcb806c832a9643e8ba2abf850d559ac8e4eb8a9224181e9bcc69be17.png)
@@ -80,7 +80,7 @@ Finally started designing that clamp! I found some screws and nuts in my dad's w
 
 Added more screws because I think 34 ain't enough!
 
-So basically I removed 6 of the screws on the clamp here, but I added 6 more - 3 on top and 3 on the bottom to give it more strength
+So basically I removed 6 of the screws on the clamp here, but I added 6 more - 3 on top and 3 on the bottom to give it more strength 
 
 ![Ramie_monitora_2026-Oct-17_08-11-03PM-000_CustomizedView26192489886](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/68dbb948e4f73f3ef8c2f61504de4bb3f4e1b75c61abfe1cf913ad45261c8fcc.png)
 ![a1a3a0b0-2477-4e10-9f4f-27a066c9c924](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/a2c9cdd89e3d09de8a8644ee67ea6f8a2fd37f8f0abc0850d1f4cc6b7799b220.png)
@@ -98,9 +98,9 @@ Just like before, three on top and bottom + two more right behind the monitor.
 
 ![Ramie_monitora_2026-Oct-17_08-09-52PM-000_CustomizedView5526332334](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/6588d9cedaf9cfa84206d37cd0d473e02e67c8bec166742c1b0326267710c911.png)
 
-So basically the total amount of screws is
+So basically the total amount of screws is 
 
-28 (front clamp)
+28 (front clamp) 
 + 6 (45 angle clamp)
 + 6 (M6 screws for tightening the clamp)
 + 4 (working as hinges)
@@ -110,6 +110,7 @@ So basically the total amount of screws is
 + 4 (used to screw the monitor to the arm)
 
 which equals to... 62 screws!!! I think thats a lot of screws and I might add even more tomorrow xDDD
+
 
 Here's a render of the current model!
 ![08f3e530-4267-4964-b49a-6792f04b976e](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/156442a5c17296abbc379b3b0bfccbec739174fc4594df8a5e14bf5cf45c4b05.png)
@@ -133,7 +134,7 @@ Also I added a benchy in the middle, because I think it looks cool and I just lo
 
 I think I forgot to add a render of the clamp when I was designing it, so here it is!
 
-Channels for hot glue/silicone so the clamp will not scratch the windowsill
+Channels for hot glue/silicone so the clamp will not scratch the windowsill 
 ![Ramie_monitora_2026-Oct-18_07-36-23PM-000_CustomizedView19883709315](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/a5c3656bf5bf70fd614e8256832ff71a9a9ca2b8bbd784d082a00b72cacf3228.png)
 
 And a totally normal amount of screws on the front of the clamp!
@@ -153,10 +154,12 @@ Render of the final model:
 **2.75h**
 
 Sooo... It turns out that 3D printing a monitor arm is a bad idea...
-
+ 
 That thing is just too elastic, so basically it's unable to hold the monitor in place compared to metal. So I think I'm just going to redesign some things and maybe use the part that's not used for a microphone arm or smth.
 
 ![image](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/216f30ae80333f236b2ceca0a85bc39798217df514342608ca2bf28c14586431.png)
+
+
 
 Cleaning the PVA glue from the parts:
 ![image](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/12f8e964c60178fbd3f30a814324b076f03f86e72966ce3d1763ede1044edfab.png)
