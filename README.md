@@ -3,7 +3,7 @@ A fully 3D printed monitor arm designed to be mounted on a windowsill. It also h
 <br>
 <img width="1500" height="auto" alt="Ramie_monitora_2026-Dec-19_10-17-39PM-000_CustomizedView1962439139" src="https://github.com/user-attachments/assets/27d2b7f5-d9f1-4a8e-8b32-bde9c47b92fd" />
 
-You can download .stl files in the "3D models" folder or <a href="https://drive.google.com/file/d/1uMzoQC_kH_3m3Be0wmr90438KvRR4jdR/view?usp=sharing">click this link</a> to get the higher quality .f3d file (172,1 MB! - Old model, gonna update it soon)
+You can download .stl files in the "3D models" folder or <a href="https://drive.google.com/drive/folders/14NkLNdqTi1L09diCnc_0EHPIxSa2KmmY?usp=sharing">click this link</a> to get the higher quality .f3d file (352 MB!)
 <br><br>
 The original model was supposed to look like this, but due to my lack of working neurons I forgot that gravity exists.<br>
 <img width="400" height="" alt="e0d39258-a263-4af1-a4f2-4613086c13d7" src="https://github.com/user-attachments/assets/7603f828-b319-4a26-a4d0-2703a00b1976" />
